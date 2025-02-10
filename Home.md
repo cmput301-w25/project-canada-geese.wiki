@@ -6,3 +6,4 @@ Welcome to the project-canada-geese wiki!
 
 **Useful Resources**
 - [How to manage github issues for (priority, etc)?](https://softwareengineering.stackexchange.com/questions/129714/how-to-manage-github-issues-for-priority-etc)
+- [Figma Tutorial For Beginners](https://www.figma.com/community/file/1006624870389379433)
