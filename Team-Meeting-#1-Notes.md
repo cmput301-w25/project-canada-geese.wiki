@@ -7,3 +7,4 @@
 * **Object-Oriented Analysis:** Zige, Xinyuan
 * **Tool use:** All members
 ### 3. Specified expected sub-issue format with the TA
+### 4. Specified expected CRC card format with the TA
