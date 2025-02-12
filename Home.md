@@ -14,3 +14,7 @@ See the project milestones section below for information about submissions for e
 
 ### Project Milestones
 * Project 1
+> 1. [Team info](https://github.com/cmput301-w25/project-canada-geese/blob/main/code/project-canada-geese/.github/CODEOWNERS)
+> 2. [Repository]( https://github.com/cmput301-w25/project-canada-geese.git)
+> 3. [Board]( https://github.com/orgs/cmput301-w25/projects/93)
+> 4. [Wiki page](https://github.com/cmput301-w25/project-canada-geese/wiki)
