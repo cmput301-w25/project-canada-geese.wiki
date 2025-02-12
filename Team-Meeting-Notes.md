@@ -5,7 +5,7 @@
 3. Updated member information
 4. Discussed about adding configuration and setting up wiki page 
 
-### Team meetup on Feb 4th, 2025
+### Team meetup #2 on Feb 4th, 2025
 
 1. Discussed about Project 2
 2. Assigned tasks to each team member
