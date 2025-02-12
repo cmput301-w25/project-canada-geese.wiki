@@ -12,13 +12,6 @@ See the project milestones section below for information about submissions for e
 | Zige Lei | zige3 | Zige3     |
 | Camden Babin | cwbabin | CamdenBabin   |
 
-
-### Team Meetings
-- [[Team Meeting #1 Notes]]
-- [[Team Meeting #2 Notes]]
-- [[Team Meeting #3 Notes]]
-
-
 ### Useful Resources
 **GitHub Usage**
 - [How to manage github issues for (priority, etc)?](https://softwareengineering.stackexchange.com/questions/129714/how-to-manage-github-issues-for-priority-etc)
