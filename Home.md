@@ -1,5 +1,5 @@
 Welcome to the project-canada-geese wiki!
-
+See the project milestones section below for information about submissions for each deadline.
 ### Team Meetings
 - [[Team Meeting #1 Notes]]
 - [[Team Meeting #2 Notes]]
