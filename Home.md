@@ -12,3 +12,5 @@ See the project milestones section below for information about submissions for e
 | Zige Lei | zige3 | Zige3     |
 | Camden Babin | cwbabin | CamdenBabin   |
 
+### Project Milestones
+* Project 1
