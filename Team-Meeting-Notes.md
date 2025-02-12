@@ -3,3 +3,4 @@
 2. Initialized repository and Android Studio project
 3. Updated member information
 4. Discussed about adding configuration and setting up wiki page 
+
