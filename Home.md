@@ -22,4 +22,4 @@ See the project milestones section below for information about submissions for e
 * Project 2
 > 1. Product Backlog (User stories, issues, milestones)
 > 2. UI Mockups & Storyboard (Diagrams in Figma)
-> 3. Object-Oriented Analysis (CRC Cards & Wiki)
+> 3. [Object-Oriented Analysis (CRC Cards & Wiki)](https://github.com/cmput301-w25/project-canada-geese/wiki/CRC-Cards-(Part-2))
