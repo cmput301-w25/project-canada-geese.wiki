@@ -1,4 +1,5 @@
 ## CRC Cards for Students
-![Main_Screens__Dialogs](https://github.com/user-attachments/assets/a5d91df7-5d67-42c5-bd9a-027c1707800b)
+![crcstudent](https://github.com/user-attachments/assets/bc09d284-5460-4b10-b998-787725eee3cd)
+
 ## CRC Cards for Administrators
 <img width="1424" alt="CRC_Cards" src="https://github.com/user-attachments/assets/eb081bde-0662-46fd-844d-3bd6cd391564" />
