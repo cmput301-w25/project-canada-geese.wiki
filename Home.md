@@ -20,6 +20,6 @@ See the project milestones section below for information about submissions for e
 > 4. [Wiki page](https://github.com/cmput301-w25/project-canada-geese/wiki)
 
 * Project 2
-> 1. Product Backlog (User stories, issues, milestones)
+> 1. [Product Backlog (User stories, issues, milestones)](https://github.com/orgs/cmput301-w25/projects/93)
 > 2. [UI Mockups & Storyboard (Diagrams in Figma)](https://github.com/cmput301-w25/project-canada-geese/wiki/UI-Mockups-&-Storyboard-(Diagrams-in-Figma))
 > 3. [Object-Oriented Analysis (CRC Cards & Wiki)](https://github.com/cmput301-w25/project-canada-geese/wiki/CRC-Cards-(Part-2))
