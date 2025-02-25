@@ -23,3 +23,9 @@
 2. Discuss about wow factors (potential add-on features)
 3. Finalize user story priorities and specify main dialogs
 4. Discuss about main UI design (based on 3)
+
+### Team meetup #4 on Feb. 18th, 2025
+
+**details of discussion:**
+1.Discussion about the division of work for each team member
+2.Finish almost all the parts of part3
