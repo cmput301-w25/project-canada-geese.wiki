@@ -9,16 +9,15 @@
 
 1. Discussed about Project 2
 2. Assigned tasks to each team member
-   * **Product Backlog:** Adil, Camden, Saarah, Xinmeng
-   * **User Interface Mockups and Storyboard Sequences:** Saarah, Xinmeng
-   * **Object-Oriented Analysis:** Zige, Xinyuan
-   * **Tool use:** All members
+   * **Product Backlog：** Adil, Camden, Saarah, Xinmeng
+   * **User Interface Mockups and Storyboard Sequences：** Saarah, Xinmeng
+   * **Object-Oriented Analysis：** Zige, Xinyuan
+   * **Tool use：** All members
 3. Specified expected sub-issue format with the TA
 4. Specified expected CRC card format with the TA
 
 ### Team meetup #3 on Feb. 11th, 2025
 
-**details of discussion:** 
 1. Confirm sub-issue format with the TA
 2. Discuss about wow factors (potential add-on features)
 3. Finalize user story priorities and specify main dialogs
@@ -26,6 +25,10 @@
 
 ### Team meetup #4 on Feb. 18th, 2025
 
-**details of discussion:**
-1.Discussion about the division of work for each team member
-2.Finish almost all the parts of part3
+1. Discussion about the division of work for each team member
+   * **Authentication - UI & Validation：** Xinyuan Zhang
+   * **Authentication - Backend：** Xinmeng
+   * **Authentication - Session Management & Navigation：** Adil Tapal
+   * **Mood Events - UI & Input Handling：** Zige Lei
+   * **Mood Events - Database & Editing：** Camden
+2. Finish almost all the parts of part3
