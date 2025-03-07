@@ -26,11 +26,12 @@
 ### Team meetup #4 on Feb. 18th, 2025
 
 1. Discussion about the division of work for each team member
-   * **Authentication - UI & Validation：** Xinyuan Zhang
+   * **Authentication - UI & Validation：** Xinyuan
    * **Authentication - Backend：** Xinmeng
-   * **Authentication - Session Management & Navigation：** Adil Tapal
-   * **Mood Events - UI & Input Handling：** Zige Lei
+   * **Authentication - Session Management & Navigation：** Adil
+   * **Mood Events - UI & Input Handling：** Zige
    * **Mood Events - Database & Editing：** Camden
+   * **Mood History & Filtering：** Saarah
 
 ### Team meetup #5 on Feb. 25th, 2025
 
@@ -41,8 +42,9 @@
 
 1. Discussion about the new work to do due to the overview of Part 3 just posted
 2. Subdivide deliverables for each group member
-   * **Test case: **Xinyuan Zhang&Zige Lei
-   * **
+   * **Test case:** Xinyuan Zhang & Zige
+   * **Object-Oriented Design:** Saarah & Xinmeng
+   * **Code Documentation:** Camden & Adil
 
 ### Team meetup #7 on Mar. 7th, 2025
 
