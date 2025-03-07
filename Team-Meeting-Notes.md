@@ -19,9 +19,9 @@
 ### Team meetup #3 on Feb. 11th, 2025
 
 1. Confirm sub-issue format with the TA
-2. Discuss about wow factors (potential add-on features)
+2. Discuss wow factors (potential add-on features)
 3. Finalize user story priorities and specify main dialogs
-4. Discuss about main UI design (based on 3)
+4. Discuss the main UI design (based on 3)
 
 ### Team meetup #4 on Feb. 18th, 2025
 
@@ -31,4 +31,21 @@
    * **Authentication - Session Management & Navigation：** Adil Tapal
    * **Mood Events - UI & Input Handling：** Zige Lei
    * **Mood Events - Database & Editing：** Camden
-2. Finish almost all the parts of part3
+
+### Team meetup #5 on Feb. 25th, 2025
+
+1. Team members communicate with each other about what has been done
+2. Begin to collaborate on interrelated parts
+
+### Team meetup #6 on Mar. 5th, 2025
+
+1. Discussion about the new work to do due to the overview of Part 3 just posted
+2. Subdivide deliverables for each group member
+   * **Test case: **Xinyuan Zhang&Zige Lei
+   * **
+
+### Team meetup #7 on Mar. 7th, 2025
+
+1. Double-check the progress of each group member to confirm everything goes well
+2. Modification of wrong branches and json files
+3. Organization of the structure of the whole project
