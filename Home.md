@@ -13,13 +13,18 @@ See the project milestones section below for information about submissions for e
 | Camden Babin | cwbabin | CamdenBabin   |
 
 ### Project Milestones
-* Project 1
+* Project part 1
 > 1. [Team info](https://github.com/cmput301-w25/project-canada-geese/blob/main/code/project-canada-geese/.github/CODEOWNERS)
 > 2. [Repository]( https://github.com/cmput301-w25/project-canada-geese.git)
 > 3. [Board]( https://github.com/orgs/cmput301-w25/projects/93)
 > 4. [Wiki page](https://github.com/cmput301-w25/project-canada-geese/wiki)
 
-* Project 2
+* Project part 2
 > 1. [Product Backlog (User stories, issues, milestones)](https://github.com/orgs/cmput301-w25/projects/93)
 > 2. [UI Mockups & Storyboard (Diagrams in Figma)](https://github.com/cmput301-w25/project-canada-geese/wiki/UI-Mockups-&-Storyboard-(Diagrams-in-Figma))
 > 3. [Object-Oriented Analysis (CRC Cards & Wiki)](https://github.com/cmput301-w25/project-canada-geese/wiki/CRC-Cards-(Part-2))
+
+* Project part 3
+> 1. [UI Mockups & Storyboard updated (Diagrams from Figma with screenshots)](link)
+> 2. [Product Backlog updated (User stories, issues, milestones)](https://github.com/orgs/cmput301-w25/projects)
+> 3. [UML diagram](link)
