@@ -1,6 +1,6 @@
 Week 1 (Feb 18 - Feb 25)
 Goal: Core UI components, backend authentication setup, session redirection, and basic mood event handling.
-
+------------------------------------------------------------------------------------------------------------------------------------------------------
 Member 1: Xinyuan Zhang (Authentication - UI & Validation)
 Design Sign-up UI (#91)
 Validate username uniqueness (#92)
@@ -24,10 +24,10 @@ Add optional social situation textbox (#66)
 
 Member 6: Saarah (Mood History & Filtering)
 Create UI list to display mood history (#29)
---------------------------------------------------------------------------------------------------------------------------------------------------
+
 Week 2 (Feb 26 - Mar 3)
 Goal: Functional authentication, session management, mood filtering & search, and UI interactions.
-
+----------------------------------------------------------------------------------------------------------------------------------------------------
 Member 1: Xinyuan Zhang
 Add "Logout" button to UI (#102)
 Add "Delete Account" button to UI (#107)
@@ -50,10 +50,11 @@ Add button to enable edit mode (#87)
 
 Member 6: Xinmeng
 Implement text-based search for mood events (#42)
----------------------------------------------------------------------------------------------------------------------------------------------------
+
+
 Week 3 (Mar 4 - Mar 10)
 Goal: Final refinements, optimization, and integration testing.
-
+---------------------------------------------------------------------------------------------------------------------------------------------------
 Member 1: Xinyuan Zhang
 Final UI refinements and bug fixes
 
