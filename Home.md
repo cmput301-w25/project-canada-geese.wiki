@@ -27,4 +27,4 @@ See the project milestones section below for information about submissions for e
 * Project part 3
 > 1. [UI Mockups & Storyboard updated (Diagrams from Figma with screenshots)](link)
 > 2. [Product Backlog updated (User stories, issues, milestones)](https://github.com/orgs/cmput301-w25/projects)
-> 3. [UML diagram](link)
+> 3. [UML diagram](https://github.com/user-attachments/assets/7bd5b6f3-3c70-4771-8295-b9609ca8a03b)
