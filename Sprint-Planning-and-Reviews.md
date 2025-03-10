@@ -2,9 +2,9 @@ Week 1 (Feb 18 - Feb 25)
 Goal: Core UI components, backend authentication setup, session redirection, and basic mood event handling.
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 Member 1: Xinyuan Zhang (Authentication - UI & Validation)
-Design Sign-up UI (#91)
-Validate username uniqueness (#92)
-Design Login UI (#97)
+1. Design Sign-up UI (#91)
+2. Validate username uniqueness (#92)
+3. Design Login UI (#97)
 
 Member 2: Camden (Authentication - Backend)
 Store new user credentials in Firebase (#93)
