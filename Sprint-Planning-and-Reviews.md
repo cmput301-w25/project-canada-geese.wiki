@@ -5,7 +5,7 @@ Member 1: Xinyuan Zhang (Authentication - UI & Validation)
 2. Validate username uniqueness (#92)
 3. Design Login UI (#97)
 
-Member 2: Camden (Authentication - Backend)
+Member 2: Xinmeng & Camden (Authentication - Backend)
 1. Store new user credentials in Firebase (#93)
 2. Verify credentials against Firebase (#98)
 
