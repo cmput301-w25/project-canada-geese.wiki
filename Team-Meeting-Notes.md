@@ -52,7 +52,7 @@
 2. Modification of wrong branches and json files
 3. Organization of the structure of the whole project
 
-### Team meetup #8 on Mar. 9th 2025
+### Team meetup #8 on Mar. 9th, 2025
 
 1. Combine the work of all teammates into one functioning app featuring half the user stories
 2. Add final touch-ups to the UI for project part 3
