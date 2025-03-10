@@ -1,4 +1,4 @@
-### Remote meetup #1 on Jan. 30th & 31th, 2025
+### Remote meetup #1 on Jan. 30th & 31st, 2025
 
 1. Discussed about Project 1
 2. Initialized repository and Android Studio project
@@ -42,7 +42,7 @@
 
 1. Discussion about the new work to do due to the overview of Part 3 just posted
 2. Subdivide deliverables for each group member
-   * **Test case:** Xinyuan Zhang & Zige
+   * **Test cases:** Xinyuan Zhang & Zige
    * **Object-Oriented Design:** Saarah & Xinmeng
    * **Code Documentation:** Camden & Adil
 
@@ -51,3 +51,9 @@
 1. Double-check the progress of each group member to confirm everything goes well
 2. Modification of wrong branches and json files
 3. Organization of the structure of the whole project
+
+### Team meetup #8 on Mar. 9th 2025
+
+1. Combine the work of all teammates into one functioning app featuring half the user stories
+2. Add final touch-ups to the UI for project part 3
+3. Update project backlog to reflect current priorities and completed tasks 
