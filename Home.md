@@ -25,6 +25,6 @@ See the project milestones section below for information about submissions for e
 > 3. [Object-Oriented Analysis (CRC Cards & Wiki)](https://github.com/cmput301-w25/project-canada-geese/wiki/CRC-Cards-(Part-2))
 
 * Project part 3
-> 1. [UI Mockups & Storyboard (Diagrams from Figma with screenshots updated to reflect current app status)](link)
+> 1. [UI Mockups & Storyboard (Diagrams from Figma with screenshots updated to reflect current app status)](https://github.com/cmput301-w25/project-canada-geese/wiki/Part-3%E2%80%90-User-Interface-Mockup-&-Storyboard)
 > 2. [Product Backlog updated (User stories, issues, milestones)](https://github.com/orgs/cmput301-w25/projects/93)
 > 3. [UML diagram](https://github.com/user-attachments/assets/7bd5b6f3-3c70-4771-8295-b9609ca8a03b)
