@@ -57,3 +57,7 @@
 1. Combine the work of all teammates into one functioning app featuring half the user stories
 2. Add final touch-ups to the UI for project part 3
 3. Update project backlog to reflect current priorities and completed tasks 
+
+### Team meetup #9 on Mar. 11st, 2025
+
+1. 
