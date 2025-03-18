@@ -61,3 +61,12 @@
 ### Team meetup #9 on Mar. 11st, 2025
 
 1. 
+
+### Team meetup #10 on Mar. 15th, 2025
+
+1. 
+
+### Team meetup #11 on Mar. 18th, 2025
+
+1. Get feedback details from the TA
+2. Specified with TEST CASES, USER STORY, UML GRAPH AND OFFLINE PAGE.
