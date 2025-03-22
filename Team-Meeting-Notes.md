@@ -18,10 +18,10 @@
 
 ### Team meetup #3 on Feb. 11th, 2025
 
-1. Confirm sub-issue format with the TA
-2. Discuss wow factors (potential add-on features)
-3. Finalize user story priorities and specify main dialogs
-4. Discuss the main UI design (based on 3)
+1. Confirmed sub-issue format with the TA
+2. Discussed wow factors (potential add-on features)
+3. Finalized user story priorities and specify main dialogs
+4. Discusseda bout the main UI design (based on 3)
 
 ### Team meetup #4 on Feb. 18th, 2025
 
@@ -35,38 +35,47 @@
 
 ### Team meetup #5 on Feb. 25th, 2025
 
-1. Team members communicate with each other about what has been done
-2. Begin to collaborate on interrelated parts
+1. Team members communicated with each other about what has been done
+2. Began to collaborate on interrelated parts
 
 ### Team meetup #6 on Mar. 5th, 2025
 
-1. Discussion about the new work to do due to the overview of Part 3 just posted
-2. Subdivide deliverables for each group member
+1. Discussed about the new work to do due to the overview of Part 3 just posted
+2. Subdivided deliverables for each group member
    * **Test cases:** Xinyuan Zhang & Zige
    * **Object-Oriented Design:** Saarah & Xinmeng
    * **Code Documentation:** Camden & Adil
 
 ### Team meetup #7 on Mar. 7th, 2025
 
-1. Double-check the progress of each group member to confirm everything goes well
+1. Double-checked the progress of each group member to confirm everything goes well
 2. Modification of wrong branches and json files
 3. Organization of the structure of the whole project
 
 ### Team meetup #8 on Mar. 9th, 2025
 
-1. Combine the work of all teammates into one functioning app featuring half the user stories
-2. Add final touch-ups to the UI for project part 3
-3. Update project backlog to reflect current priorities and completed tasks 
+1. Combined the work of all teammates into one functioning app featuring half the user stories
+2. Added final touch-ups to the UI for project part 3
+3. Updated project backlog to reflect current priorities and completed tasks 
 
 ### Team meetup #9 on Mar. 11st, 2025
 
-1. 
+1. Demonstrated current work (Project Part3; Halfway Checkpoint) and main features to the TA and got feedbacked
+2. Discussed about updated user stories with the TA
+3. Discussed what further implementations are needed and what current implementations should be edited
 
 ### Team meetup #10 on Mar. 15th, 2025
 
-1. 
+1. Elaborated on further implementation plans in detail
+2. Assigned major remaining tasks to each team member
 
 ### Team meetup #11 on Mar. 18th, 2025
 
 1. Get feedback details from the TA
-2. Specified with TEST CASES, USER STORY, UML GRAPH AND OFFLINE PAGE.
+2. Specified with TEST CASES, USER STORY, UML GRAPH AND OFFLINE PAGE
+
+### Team meetup #12 on Mar. 22nd, 2025
+
+1.
+2.
+3.
