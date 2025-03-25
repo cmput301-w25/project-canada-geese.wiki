@@ -3,7 +3,7 @@
 1. Discussed about Project 1
 2. Initialized repository and Android Studio project
 3. Updated member information
-4. Discussed about adding configuration and setting up wiki page 
+4. Discussed about adding configuration and setting up the wiki page 
 
 ### Team meetup #2 on Feb 4th, 2025
 
@@ -48,8 +48,8 @@
 
 ### Team meetup #7 on Mar. 7th, 2025
 
-1. Double-checked the progress of each group member to confirm everything goes well
-2. Modification of wrong branches and json files
+1. Double-checked the progress of each group member to confirm everything is going well
+2. Modification of wrong branches and JSON files
 3. Organization of the structure of the whole project
 
 ### Team meetup #8 on Mar. 9th, 2025
@@ -60,7 +60,7 @@
 
 ### Team meetup #9 on Mar. 11st, 2025
 
-1. Demonstrated current work (Project Part3; Halfway Checkpoint) and main features to the TA and got feedbacked
+1. Demonstrated current work (Project Part3; Halfway Checkpoint) and main features to the TA and got feedback
 2. Discussed about updated user stories with the TA
 3. Discussed what further implementations are needed and what current implementations should be edited
 
@@ -76,6 +76,6 @@
 
 ### Team meetup #12 on Mar. 22nd, 2025
 
-1.
+1. Improve the Test Case for each function, and delete unnecessary test cases from Part 3
 2.
 3.
