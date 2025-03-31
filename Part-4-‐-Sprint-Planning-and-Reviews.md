@@ -56,6 +56,7 @@ Week 3 (Mar 25 - Mar 31): Fixing issues, testing, finalization
 Member 1: Xinyuan Zhang (Testing)
 1. Implement test cases
 2. Fixed launch activity
+
 Member 2: Xinmeng Zheng (Documentation & Testing)
 1. Plan intent testing cases
 2. Update UML, project documents
