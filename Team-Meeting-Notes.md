@@ -71,11 +71,11 @@
 
 ### Team meetup #11 on Mar. 18th, 2025
 
-1. Get feedback details from the TA
+1. Got feedback details from the TA
 2. Specified with TEST CASES, USER STORY, UML GRAPH AND OFFLINE PAGE
 
 ### Team meetup #12 on Mar. 22nd, 2025
 
-1. Improve the Test Case for each function, and delete unnecessary test cases from Part 3
-2.
-3.
+1. Improve unit tests, and delete unnecessary test cases from Part 3
+2. Set individual deadlines
+3. Discussed about current UI
