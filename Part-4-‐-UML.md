@@ -1,5 +1,5 @@
 # List of Classes
-![Part4UML-ClassLisr drawio](https://github.com/user-attachments/assets/70a63050-f0ad-4d4a-9485-9cfaf5e67464)
+![Part4UML-Classes drawio](https://github.com/user-attachments/assets/3e844f9c-1980-46af-8608-795646cf349e)
 
 # UML Diagram
-![Part4UML-Relationships drawio](https://github.com/user-attachments/assets/d0325c86-84c2-4246-8bd2-3adeb44fc53d)
+![Part4UML-Relations drawio](https://github.com/user-attachments/assets/bc62f590-7f13-4d67-8fcd-0a5e57fbdd7c)
