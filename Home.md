@@ -34,4 +34,4 @@ See the project milestones section below for information about submissions for e
 > 1. [UI Mockups & Storyboard (Diagrams from Figma with screenshots updated to reflect current app status)]
 > 2. [Product Backlog Updated (User stories, issues, milestones)]
 > 3. [UML Diagram]
-> 4. [Sprint Planning and Reviews]
+> 4. [Sprint Planning and Reviews](https://github.com/cmput301-w25/project-canada-geese/wiki/Part-4-%E2%80%90-Sprint-Planning-and-Reviews)
