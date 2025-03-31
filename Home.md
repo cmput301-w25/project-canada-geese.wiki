@@ -15,8 +15,8 @@ See the project milestones section below for information about submissions for e
 ### Project Milestones
 * Project part 1
 > 1. [Team info](https://github.com/cmput301-w25/project-canada-geese/blob/main/code/project-canada-geese/.github/CODEOWNERS)
-> 2. [Repository]( https://github.com/cmput301-w25/project-canada-geese.git)
-> 3. [Board]( https://github.com/orgs/cmput301-w25/projects/93)
+> 2. [Repository](https://github.com/cmput301-w25/project-canada-geese.git)
+> 3. [Board](https://github.com/orgs/cmput301-w25/projects/93)
 > 4. [Wiki page](https://github.com/cmput301-w25/project-canada-geese/wiki)
 
 * Project part 2
@@ -32,6 +32,6 @@ See the project milestones section below for information about submissions for e
 
 * Project part 4
 > 1. [UI Mockups & Storyboard (Diagrams from Figma with screenshots updated to reflect current app status)]
-> 2. [Product Backlog Updated (User stories, issues, milestones)]((https://github.com/orgs/cmput301-w25/projects/93))
+> 2. [Product Backlog Updated (User stories, issues, milestones)](https://github.com/cmput301-w25/project-canada-geese.git)
 > 3. [UML Diagram](https://github.com/cmput301-w25/project-canada-geese/wiki/Part-4-%E2%80%90-UML)
 > 4. [Sprint Planning and Reviews](https://github.com/cmput301-w25/project-canada-geese/wiki/Part-4-%E2%80%90-Sprint-Planning-and-Reviews)
