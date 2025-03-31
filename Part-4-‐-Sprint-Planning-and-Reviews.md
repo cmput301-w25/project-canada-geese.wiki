@@ -55,7 +55,7 @@ Week 3 (Mar 25 - Mar 31): Fixing issues, testing, finalization
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 Member 1: Xinyuan Zhang (Testing)
 1. Implement test cases
-
+2. Fixed launch activity
 Member 2: Xinmeng Zheng (Documentation & Testing)
 1. Plan intent testing cases
 2. Update UML, project documents
@@ -66,9 +66,9 @@ Member 3: Adil Tapal (User Interface & Settings)
 3. Add follow request fragments and UI
 4. Add settings page
 
-Member 4: Zige Lei (Mood Event Handling - Detail Display)
-1. Fixed launch activity
-2. Implement test cases
+Member 4: Zige Lei (Mood Event Handling - Detail Display & Testing)
+1. Implement test cases
+2. Initially setting up the edit mood dialog
 
 Member 5: Camden Babin (Mood Event Handling - Editing, Image, Map Filtering)
 1. Update mood event handling (display card, editing)
