@@ -79,3 +79,9 @@
 1. Improve unit tests, and delete unnecessary test cases from Part 3
 2. Set individual deadlines
 3. Discussed about current UI
+
+### Team meetup #13 on Mar. 31st, 2025
+
+1. Final check with test cases and code part
+2. Updated the new version of mockup and storyboard for part 4
+3. Discussed the division of labor for each group member in the final presentation
